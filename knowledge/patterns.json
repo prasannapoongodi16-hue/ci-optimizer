@@ -1,0 +1,4 @@
+{
+  "slow_build": "enable_caching",
+  "test_failures": "fix_tests"
+}

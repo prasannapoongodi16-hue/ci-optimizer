@@ -1,0 +1,4 @@
+{
+  "enable_caching": "Reduces dependency install time",
+  "increase_parallelism": "Speeds up job execution"
+}
